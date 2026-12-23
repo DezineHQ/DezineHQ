@@ -42,6 +42,16 @@ Select a screenshot to explore the project on our website.
 
 **[Planet of the Vapes](https://dezinehq.com/work/planet-of-the-vapes)** — Customers can browse by brand or category and choose between delivery and collection in Klerksdorp.
 
+<p align="center">
+  <a href="https://dezinehq.com/work#case-study-vape-crew"><img width="48%" src="./screenshots/vape-crew.webp" alt="Vape Crew — Brand navigation, retail and wholesale options"></a>
+  &nbsp;
+  <a href="https://dezinehq.com/work#case-study-vanilla-vapes"><img width="48%" src="./screenshots/vanilla-vapes.webp" alt="Vanilla Vape — Featured categories and new arrivals"></a>
+</p>
+
+**[Vape Crew](https://dezinehq.com/work#case-study-vape-crew)** — We gave retail and wholesale customers separate ways to shop. Retail shoppers can browse by brand and check stock directly on each product card.
+
+**[Vanilla Vape](https://dezinehq.com/work#case-study-vanilla-vapes)** — Shoppers can narrow search results by brand, collection or category and show only items in stock.
+
 ---
 
 We build with **Laravel**, **Livewire** and **Tailwind CSS**.
