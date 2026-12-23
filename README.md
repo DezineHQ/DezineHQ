@@ -2,22 +2,48 @@
 
 I'm Ridwan Guman. At **Dezine HQ** in Benoni, South Africa, we build websites, online stores and custom Laravel applications.
 
-Our work often starts with a question a customer or a team needs to answer. Which engine fits my car? Which invoices are still unpaid? We design the search tools, checkout flows and dashboards that help people find out.
-
 ## Selected work
 
-**[Japan Auto Trading](https://dezinehq.com/work/japan-auto-trading) · Automotive parts**  
-Shoppers can search by engine code and narrow the catalogue by manufacturer and part category.
+Select a screenshot to explore the project on our website.
 
-**[GA2 Parfum](https://dezinehq.com/work/ga2-parfum) · Online retail**  
-A scent finder helps shoppers explore fragrances. They can compare bundle prices, see what's included and check availability before adding a set to their cart.
+### Online stores
 
-**[LedgerDash](https://dezinehq.com/work#case-study-ledgerdash) · Business software**  
-Small businesses can create and share invoices, record payments and track expenses in one place.
+<p align="center">
+  <a href="https://dezinehq.com/work/japan-auto-trading"><img width="48%" src="./screenshots/japan-auto-trading.webp" alt="Japan Auto Trading — Engine search and parts catalogue"></a>
+  &nbsp;
+  <a href="https://dezinehq.com/work/ga2-parfum"><img width="48%" src="./screenshots/ga2-parfum.webp" alt="GA2 Parfum — Fragrance collection and scent finder"></a>
+</p>
 
-**[F2K Petroleum](https://dezinehq.com/work/f2k-petroleum) · Wholesale enquiries**  
-We separated fuel supply, lubricants and dispensing equipment so buyers can find the right service and request a quote.
+**[Japan Auto Trading](https://dezinehq.com/work/japan-auto-trading)** — Customers can search by engine code, then filter parts by manufacturer and category.
 
-We build with **Laravel**, **Livewire** and **Tailwind CSS**. Our client code stays private. The case studies show how the finished products work.
+**[GA2 Parfum](https://dezinehq.com/work/ga2-parfum)** — A scent finder helps shoppers discover fragrances and compare bundles by price and availability.
+
+### Business websites and software
+
+<p align="center">
+  <a href="https://dezinehq.com/work#case-study-ledgerdash"><img width="48%" src="./screenshots/ledgerdash.webp" alt="LedgerDash — Invoice preview and product demonstration"></a>
+  &nbsp;
+  <a href="https://dezinehq.com/work/f2k-petroleum"><img width="48%" src="./screenshots/f2k-petroleum.webp" alt="F2K Petroleum — Wholesale fuel and equipment services"></a>
+</p>
+
+**[LedgerDash](https://dezinehq.com/work#case-study-ledgerdash)** — Small businesses can share invoices, record payments and track expenses in one workspace.
+
+**[F2K Petroleum](https://dezinehq.com/work/f2k-petroleum)** — Buyers can find fuel, lubricants or dispensing equipment and request a quote for the right service.
+
+### Vape online stores
+
+<p align="center">
+  <a href="https://dezinehq.com/work/vape-outlet"><img width="48%" src="./screenshots/vape-outlet.webp" alt="Vape Outlet — Bundle pricing and product range"></a>
+  &nbsp;
+  <a href="https://dezinehq.com/work/planet-of-the-vapes"><img width="48%" src="./screenshots/planet-of-the-vapes.webp" alt="Planet of the Vapes — Category navigation and new arrivals"></a>
+</p>
+
+**[Vape Outlet](https://dezinehq.com/work/vape-outlet)** — We grouped flavours by model and showed pack sizes and savings together so customers can compare bundles.
+
+**[Planet of the Vapes](https://dezinehq.com/work/planet-of-the-vapes)** — Customers can browse by brand or category and choose between delivery and collection in Klerksdorp.
+
+---
+
+We build with **Laravel**, **Livewire** and **Tailwind CSS**.
 
 [Explore our portfolio](https://dezinehq.com/work) · [Discuss a project](https://dezinehq.com/contact) · [info@dezinehq.com](mailto:info@dezinehq.com)
